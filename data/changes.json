@@ -1,0 +1,2074 @@
+[
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "AnyAPI",
+    "models": "",
+    "details": "Free plan with 100K AnyTokens/day plus zero-priced (free) models.",
+    "website": "https://anyapi.ai/pricing"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "NovAI",
+    "models": "",
+    "details": "5 free Chinese models (GLM-4.7-Flash, GLM-4.6V-Flash, CogView-3-Flash, CogVideoX-Flash…), 10 calls/day, 5 RPM, no card.",
+    "website": "https://aiapi-pro.com/free"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "Synap",
+    "models": "",
+    "details": "Daily free allowance on Qwen3 Coder 30B served on its own GPUs, 10 RPM per key.",
+    "website": "https://synap402.com"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "BlockRun",
+    "models": "",
+    "details": "9 open models free with no key, no sign-up and no wallet.",
+    "website": "https://blockrun.ai/free"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "Merkium",
+    "models": "",
+    "details": "Its own Ganymede, Pluto and Ceres models free through the API, 30 RPM per key.",
+    "website": "https://www.merkium.nl/pricing"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "Munito AI",
+    "models": "",
+    "details": "EU zero-retention provider; free tier for phone-verified accounts when capacity allows.",
+    "website": "https://docs.munito.ai/pricing"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "Logfare",
+    "models": "",
+    "details": "Free standard-tier models with fair-use limits; every request is logged.",
+    "website": "https://logfare.ai"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "BeatAPI",
+    "models": "",
+    "details": "DeepSeek V4.1 Flash, GLM-5.3-Flash and Hunyuan HY4 Flash free for a limited time.",
+    "website": "https://beatapi.io"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "KRAFTON Raon",
+    "models": "",
+    "details": "Raon-1 mini (30B, Korean/English) API free for a limited time.",
+    "website": "https://raon.krafton.ai/en/"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "Mixedbread",
+    "models": "",
+    "details": "$5 one-time credit on the free Starter plan (search, embeddings, rerank).",
+    "website": "https://www.mixedbread.com/pricing"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "New free provider",
+    "provider": "Wallaby",
+    "models": "",
+    "details": "$0.50 free trial credit for Kimi K3.1 Pro and Kimi K3, no card.",
+    "website": "https://wallabytoken.com/pricing"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "Models no longer free",
+    "provider": "AetherComputee",
+    "models": "Claude Fable 5.2, GPT-6 Luna",
+    "details": "Removed from this list: it offers closed models it does not own for free, which this list does not accept.",
+    "website": "https://aethercomputee.com/"
+  },
+  {
+    "date": "2026-12-10",
+    "change": "Models no longer free",
+    "provider": "Z.AI (GLM)",
+    "models": "GLM-5.3-Flash",
+    "details": "GLM-5.3-Flash is now paid on Z.AI directly ($0.15 in / $0.50 out per 1M tokens); GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash stay free.",
+    "website": "https://z.ai/"
+  },
+  {
+    "date": "2026-12-08",
+    "change": "Free tier ended",
+    "provider": "Hetzner Inference API",
+    "models": "",
+    "details": "Hetzner announced that its free Inference Experiment ends on 8 December 2026.",
+    "website": "https://experiments.hetzner.com/inference"
+  },
+  {
+    "date": "2026-12-08",
+    "change": "New free provider",
+    "provider": "BF16",
+    "models": "",
+    "details": "",
+    "website": "https://bf16.ai/"
+  },
+  {
+    "date": "2026-12-06",
+    "change": "New free provider",
+    "provider": "AetherComputee",
+    "models": "",
+    "details": "",
+    "website": "https://aethercomputee.com/"
+  },
+  {
+    "date": "2026-12-06",
+    "change": "Models no longer free",
+    "provider": "Nous Portal",
+    "models": "LongCat 2.5",
+    "details": "",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-12-06",
+    "change": "Models no longer free",
+    "provider": "AI Horde (OpenAI-compatible front)",
+    "models": "Gemma 4 E4B IT",
+    "details": "",
+    "website": "https://aihorde.net"
+  },
+  {
+    "date": "2026-12-05",
+    "change": "New free provider",
+    "provider": "Inpherio",
+    "models": "",
+    "details": "",
+    "website": "https://inpherio.co.uk/"
+  },
+  {
+    "date": "2026-12-04",
+    "change": "Models no longer free",
+    "provider": "Cloudflare Workers AI",
+    "models": "Llama 3.2 3B Instruct, Qwen3 30B A3B, Llama 3.1 8B Instruct (fp8), Nemotron 3 Super 120B A12B, DeepSeek R1 Distill Qwen 32B, QwQ 32B",
+    "details": "Cloudflare retired this model on November 20, 2026 (requests now fail with HTTP 410 \"Model has been deprecated\").",
+    "website": "https://dash.cloudflare.com/"
+  },
+  {
+    "date": "2026-12-03",
+    "change": "New free provider",
+    "provider": "Kado",
+    "models": "",
+    "details": "",
+    "website": "https://kado.so/"
+  },
+  {
+    "date": "2026-12-03",
+    "change": "New free provider",
+    "provider": "UncensoredLabs",
+    "models": "",
+    "details": "",
+    "website": "https://uncensoredlabs.dev/"
+  },
+  {
+    "date": "2026-12-02",
+    "change": "Models no longer free",
+    "provider": "Hanzo AI",
+    "models": "Kimi K3.1 Pro",
+    "details": "",
+    "website": "https://hanzo.ai/"
+  },
+  {
+    "date": "2026-12-02",
+    "change": "Models no longer free",
+    "provider": "Novita AI",
+    "models": "Kimi K3",
+    "details": "",
+    "website": "https://novita.ai/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "Volcengine Ark (ByteDance Doubao)",
+    "models": "",
+    "details": "",
+    "website": "https://www.volcengine.com/product/ark"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "NLP Cloud",
+    "models": "",
+    "details": "",
+    "website": "https://nlpcloud.com/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "OrcaRouter",
+    "models": "",
+    "details": "",
+    "website": "https://www.orcarouter.ai/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "Baseten",
+    "models": "",
+    "details": "",
+    "website": "https://www.baseten.co/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "Hanzo AI",
+    "models": "",
+    "details": "",
+    "website": "https://hanzo.ai/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "Modal",
+    "models": "",
+    "details": "",
+    "website": "https://modal.com/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "Baichuan AI",
+    "models": "",
+    "details": "",
+    "website": "https://platform.baichuan-ai.com/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "New free provider",
+    "provider": "AxForge",
+    "models": "",
+    "details": "",
+    "website": "https://axforge.ai/"
+  },
+  {
+    "date": "2026-11-29",
+    "change": "Models no longer free",
+    "provider": "Friendli AI",
+    "models": "GLM 5.3, GLM 5.2",
+    "details": "",
+    "website": "https://friendli.ai/"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Free tier ended",
+    "provider": "Arli AI",
+    "models": "",
+    "details": "The pricing page now starts at $15/month with no free plan.",
+    "website": "https://www.arliai.com/pricing"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "SimpleLLM",
+    "models": "Kode 14B (tier free, $0), Mistral 7B (tier free, $0)",
+    "details": "Not available for free at SimpleLLM any more.",
+    "website": "https://simplellm.eu/docs/"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "FreeInference",
+    "models": "MiniMax M3, GLM-5.3 Flash",
+    "details": "Not offered for free by FreeInference any more.",
+    "website": "https://freeinference.org"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "Inferbase",
+    "models": "GLM-4.7 Flash, Kimi K2.7 Code",
+    "details": "Not in Inferbase's public model catalog any more.",
+    "website": "https://inferbase.ai"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "Kiosapi.id",
+    "models": "Llama 3.1 8B, Qwen3 30B",
+    "details": "Not in Kiosapi.id's public model catalog any more.",
+    "website": "https://kiosapi.id/pricing"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "Kilo AI Gateway",
+    "models": "Ling 3.2 Flash",
+    "details": "Not available for free at Kilo AI Gateway any more.",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "Zro (MoonMath)",
+    "models": "GLM-5.3 Flash",
+    "details": "Not offered for free by Zro (MoonMath) any more.",
+    "website": "https://zro.moonmath.ai"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "Routeway",
+    "models": "Muse Glimmer 30B",
+    "details": "Not offered for free by Routeway any more.",
+    "website": "https://routeway.ai/"
+  },
+  {
+    "date": "2026-11-28",
+    "change": "Models no longer free",
+    "provider": "LLMTR",
+    "models": "MiMo V2.6 Pro",
+    "details": "No longer listed in LLMTR's public model catalog.",
+    "website": "https://llmtr.com/en/terms"
+  },
+  {
+    "date": "2026-11-26",
+    "change": "Free tier ended",
+    "provider": "Inferaft",
+    "models": "",
+    "details": "The launch grant of 3M free GLM 5.3 Flash tokens has ended; the official pricing page now says there is no free tier and every model needs a plan.",
+    "website": ""
+  },
+  {
+    "date": "2026-11-26",
+    "change": "New free provider",
+    "provider": "AMD Token Lab",
+    "models": "",
+    "details": "",
+    "website": "https://developer.amd.com/member-perks/"
+  },
+  {
+    "date": "2026-11-26",
+    "change": "New free provider",
+    "provider": "Plugsky",
+    "models": "",
+    "details": "",
+    "website": "https://plugsky.com/"
+  },
+  {
+    "date": "2026-11-25",
+    "change": "Free tier ended",
+    "provider": "IteraCompute",
+    "models": "",
+    "details": "The free promotion has ended: the official page now says so, and Qwen3.8-27B has been retired.",
+    "website": "https://iteracompute.com/free/"
+  },
+  {
+    "date": "2026-11-23",
+    "change": "Models no longer free",
+    "provider": "Kilo AI Gateway",
+    "models": "Dots3-Note Preview, Cohere North Mini Code",
+    "details": "No longer in Kilo Gateway's model list.",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-11-23",
+    "change": "Models no longer free",
+    "provider": "Google AI Studio",
+    "models": "Gemini 2.5 Flash-Lite, Gemini 2.5 Flash",
+    "details": "Google answers \"no longer available to new users\" (404) and points to Gemini 3.5 Flash-Lite.",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-11-23",
+    "change": "Models no longer free",
+    "provider": "Routeway",
+    "models": "DeepSeek V4.1 Flash (free)",
+    "details": "No longer in Routeway's public model list.",
+    "website": "https://routeway.ai/"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "Free tier ended",
+    "provider": "LLM7.io",
+    "models": "",
+    "details": "",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "Free tier ended",
+    "provider": "Mistral (La Plateforme)",
+    "models": "",
+    "details": "",
+    "website": "https://console.mistral.ai/"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "Free tier ended",
+    "provider": "Ollama Cloud",
+    "models": "",
+    "details": "",
+    "website": "https://ollama.com/cloud"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "New free provider",
+    "provider": "AMD Radeon Cloud (Token Factory)",
+    "models": "",
+    "details": "",
+    "website": "https://developer.amd.com.cn/radeon/tokenfactory"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "New free provider",
+    "provider": "Runcrate (free inference)",
+    "models": "",
+    "details": "",
+    "website": "https://www.runcrate.ai/inference/free"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "New free provider",
+    "provider": "CheapLLM",
+    "models": "",
+    "details": "",
+    "website": "https://cheapllm.shop/"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "New free provider",
+    "provider": "Inferaft",
+    "models": "",
+    "details": "",
+    "website": ""
+  },
+  {
+    "date": "2026-11-21",
+    "change": "Models no longer free",
+    "provider": "Novita AI",
+    "models": "DeepSeek V4.1 Flash",
+    "details": "",
+    "website": "https://novita.ai/"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "Models no longer free",
+    "provider": "Google AI Studio",
+    "models": "Gemini 2.5 Pro",
+    "details": "",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-11-21",
+    "change": "Free models added",
+    "provider": "IteraCompute",
+    "models": "Auto",
+    "details": "",
+    "website": "https://iteracompute.com/free/"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "NVIDIA NIM",
+    "models": "DiffusionGemma 26B A4B, Palmyra Creative 122B, Llama 3.2 90B Vision, Llama 3.1 Nemotron Ultra 253B, Nemotron Nano 3 30B A3B, Nemotron 3 Super 120B A12B, GPT-OSS 20B, Kimi K2.6 +1 more",
+    "details": "Endpoint retired by NVIDIA (checked against NVIDIA NIM's own model catalog).",
+    "website": "https://build.nvidia.com/explore/discover"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "Cloudflare Workers AI",
+    "models": "Kimi K2.6, Kimi K2.7 Code, DeepSeek V4.1 Flash, DeepSeek V4 Pro, DeepSeek V4 Flash 0731, GLM-5.3, GLM-5.2, GLM-5.3 Flash",
+    "details": "Cloudflare's Workers AI pricing page now lists it among the models that require a paid billing method, so it is no longer usable on a free account without a card.",
+    "website": "https://dash.cloudflare.com/"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "LLM7.io",
+    "models": "Nemotron 3 Nano 30B, GLM 5.3 Flash, MiniMax M2.7, DeepSeek V4 Flash 0731",
+    "details": "No longer served (checked against LLM7.io's own model catalog).",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "Requesty",
+    "models": "Ling 3.0 Tiny, Poolside Laguna M.1, Poolside Laguna XS.2, NVIDIA Nemotron 3 Super",
+    "details": "No longer in the catalog (checked against Requesty's own model catalog).",
+    "website": "https://requesty.ai/"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "OpenRouter",
+    "models": "Crouton Alpha (stealth, free), XingChen Xing4.0 29B A4B, Liquid LFM 2.5 2.6B",
+    "details": "No longer in the free list (checked against OpenRouter's own model catalog).",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "LLMTR",
+    "models": "Agnes 2.5 Flash, Agnes 3.0 Flash",
+    "details": "No longer listed (checked against LLMTR's own model catalog).",
+    "website": "https://llmtr.com/en/terms"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "Nous Portal",
+    "models": "Crouton Alpha (stealth, free), Reflection Beam 1.0",
+    "details": "No longer in the free catalog (checked against Nous Portal's own model catalog).",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "Pollinations.ai",
+    "models": "OpenAI GPT-class (via Pollinations)",
+    "details": "Alias removed from the catalog (checked against Pollinations.ai's own model catalog).",
+    "website": "https://pollinations.ai"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "BazaarLink",
+    "models": "Reflection Beam (free)",
+    "details": "No longer listed (checked against BazaarLink's own model catalog).",
+    "website": "https://bazaarlink.ai/free"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Models no longer free",
+    "provider": "Kilo AI Gateway",
+    "models": "Crouton Alpha (stealth, free)",
+    "details": "No longer listed (checked against Kilo AI Gateway's own model catalog).",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "OVH AI Endpoints",
+    "models": "Solaria 3, Laguna XS 2.1, Nemotron 3 Nano Omni 30B, Nemotron 3 Nano 30B, Qwen3 VL 30B A3B, Gemma 4 26B A4B, Qwen3.6 35B A3B, DeepSeek V4.1 Flash 1017",
+    "details": "",
+    "website": "https://endpoints.ai.cloud.ovh.net/"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "LLMTR",
+    "models": "K-EXAONE 2.5, Qwen3.8 Flash Next, Gemma 4 31B, MiMo V2.6 Pro, GLM-5.3, DeepSeek V4.1 Flash",
+    "details": "",
+    "website": "https://llmtr.com/en/terms"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "Kilo AI Gateway",
+    "models": "Recursive Flint v1.0, Particle-1, LFM3 1.7B, Ling 3.2 Flash, ERNIE 5.5 Flash Preview",
+    "details": "",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "OpenRouter",
+    "models": "Inkling 2 Small, Particle-1, LFM3 1.7B, Ling 3.2 Flash, ERNIE 5.5 Flash Preview",
+    "details": "",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "Vercel AI Gateway",
+    "models": "Glyph Cluster, Recursive Flint v1.0, Ampersand v0.1",
+    "details": "",
+    "website": "https://vercel.com/ai-gateway"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "MegaNova AI",
+    "models": "MN Violet Lotus 12B, Sapphira L3.3 70B, L3 8B Stheno v3.2",
+    "details": "",
+    "website": "https://docs.meganova.ai/tiers"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "Nous Portal",
+    "models": "Hunyuan Hy4 Flash, LongCat 2.5, Qwen4 Max",
+    "details": "",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "NVIDIA NIM",
+    "models": "Laguna XS 2.1, Kimi K3.1 Pro",
+    "details": "",
+    "website": "https://build.nvidia.com/explore/discover"
+  },
+  {
+    "date": "2026-11-18",
+    "change": "Free models added",
+    "provider": "Google AI Studio",
+    "models": "Gemini 4 Hydrogen",
+    "details": "",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free tier ended",
+    "provider": "AI21 Labs",
+    "models": "",
+    "details": "AI21 officially sunset the Jamba API, AI21 Maestro API and File Library on August 9, 2026 (docs.ai21.com/august-deprecation-notice). The $10 trial credit no longer gives API access to Jamba.",
+    "website": "https://docs.ai21.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free tier ended",
+    "provider": "Nebius (Token Factory)",
+    "models": "",
+    "details": "Nebius Token Factory now requires a bank card to finish onboarding and its billing documentation no longer mentions a sign-up trial credit (only promo codes and the Nebius Builder Program, by application). Reported by a visitor on Oct 15, 2026.",
+    "website": "https://tokenfactory.nebius.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free tier ended",
+    "provider": "Onomeo",
+    "models": "",
+    "details": "Onomeo's model catalog (onomeo.com/models, Nov 4, 2026) lists only paid models and shows the free-chat, free-code and free-vision models as removed. Earned rewards now only apply in its web chat. 15 models moved to 'no longer free'.",
+    "website": "https://onomeo.com"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Kiosapi.id",
+    "models": "",
+    "details": "",
+    "website": "https://kiosapi.id/pricing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "LLMTR",
+    "models": "",
+    "details": "",
+    "website": "https://llmtr.com/en/terms"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "SenseNova (SenseTime)",
+    "models": "",
+    "details": "",
+    "website": "https://www.sensenova.cn/token-plan"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Voyage AI (embeddings & rerankers)",
+    "models": "",
+    "details": "",
+    "website": "https://docs.voyageai.com/docs/pricing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Jina AI (Embeddings / Reader API)",
+    "models": "",
+    "details": "",
+    "website": "https://jina.ai/embeddings/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Google Vertex AI express mode (Gemini Enterprise Agent Platform)",
+    "models": "",
+    "details": "",
+    "website": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Sail Research",
+    "models": "",
+    "details": "",
+    "website": "https://docs.sailresearch.com/pricing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "SimpleLLM",
+    "models": "",
+    "details": "",
+    "website": "https://simplellm.eu/docs/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "MegaNova AI",
+    "models": "",
+    "details": "",
+    "website": "https://docs.meganova.ai/tiers"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Moark (Gitee AI)",
+    "models": "",
+    "details": "",
+    "website": "https://moark.com/docs/FAQ"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Mixlayer",
+    "models": "",
+    "details": "",
+    "website": "https://docs.mixlayer.com/credits-and-limits"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Bytez",
+    "models": "",
+    "details": "",
+    "website": "https://docs.bytez.com/model-api/docs/billing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "IBM watsonx.ai (Lite plan)",
+    "models": "",
+    "details": "",
+    "website": "https://www.ibm.com/products/watsonx-ai/pricing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Zhipu BigModel (China)",
+    "models": "",
+    "details": "",
+    "website": "https://docs.bigmodel.cn/cn/guide/start/model-overview"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "iFlytek Spark Lite",
+    "models": "",
+    "details": "",
+    "website": "https://www.xfyun.cn/doc/spark/HTTP调用文档.html"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Tencent Cloud TokenHub",
+    "models": "",
+    "details": "",
+    "website": "https://www.tencentcloud.com/act/pro/tokenhub"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "VLM Run Gateway",
+    "models": "",
+    "details": "",
+    "website": "https://docs.vlm.run/gateway/rate-limits"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "HPC-AI Model APIs",
+    "models": "",
+    "details": "",
+    "website": "https://www.hpc-ai.com/model-apis"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Sarvam AI",
+    "models": "",
+    "details": "",
+    "website": "https://www.sarvam.ai/api-pricing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Arli AI",
+    "models": "",
+    "details": "",
+    "website": "https://www.arliai.com/pricing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "AI Horde (OpenAI-compatible front)",
+    "models": "",
+    "details": "",
+    "website": "https://aihorde.net"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Agnes AI",
+    "models": "",
+    "details": "",
+    "website": "https://agnes-ai.com"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "LLM.kiwi",
+    "models": "",
+    "details": "",
+    "website": "https://llm.kiwi/pricing"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "AIHubMix (free models)",
+    "models": "",
+    "details": "",
+    "website": "https://aihubmix.com"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "SEA-LION API",
+    "models": "",
+    "details": "",
+    "website": "https://docs.sea-lion.ai/guides/inferencing/api"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Regolo.ai",
+    "models": "",
+    "details": "",
+    "website": "https://regolo.ai"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Gonka Broker",
+    "models": "",
+    "details": "",
+    "website": "https://gonkabroker.com"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "OpenTyphoon (Typhoon API)",
+    "models": "",
+    "details": "",
+    "website": "https://opentyphoon.ai"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Inferbase",
+    "models": "",
+    "details": "",
+    "website": "https://inferbase.ai"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Zro (MoonMath)",
+    "models": "",
+    "details": "",
+    "website": "https://zro.moonmath.ai"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "FreeInference",
+    "models": "",
+    "details": "",
+    "website": "https://freeinference.org"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "New free provider",
+    "provider": "Hyperbolic",
+    "models": "",
+    "details": "",
+    "website": "https://app.hyperbolic.xyz/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "Kilo AI Gateway",
+    "models": "Nemotron 3 Super 120B A12B, MiniMax M3.1 Flash, XingChen Xing4.0 29B A4B, LFM2.5 2.6B, Poolside Laguna XS 2.1, Poolside Laguna S 2.1",
+    "details": "No longer flagged free in the Kilo Gateway catalog (api.kilo.ai/api/gateway/models, Nov 4, 2026).",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "OpenRouter",
+    "models": "NVIDIA Nemotron 3 Super, Thinking Machines Inkling Small, Thinking Machines Inkling, Poolside Laguna S 2.1, Poolside Laguna XS 2.1, MiniMax M3.1 Flash",
+    "details": "The free :free variant is no longer in OpenRouter's public model list; only the paid version remains. Source: https://openrouter.ai/api/v1/models (checked 2026-11-04)",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "Nous Portal",
+    "models": "Meituan LongCat 2.0, LongCat 2.5 Preview, Ornith 1.5 122B, Poolside Laguna S 2.1, Laguna XS 2.1",
+    "details": "No longer in the free list of inference-api.nousresearch.com/v1/models (Nov 4, 2026).",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "Ollama Cloud",
+    "models": "GPT-OSS 20B (Cloud), GPT-OSS 120B (Cloud), Gemma 4, DeepSeek V4.1 Flash",
+    "details": "Ollama Cloud replaced its free plan with pay-as-you-go (ollama.com/pricing, Nov 4, 2026): this model is now billed per token. Only Beam is still labelled free. Thanks to the visitor who reported it.",
+    "website": "https://ollama.com/cloud"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "Qwen (Alibaba)",
+    "models": "Qwen3.6 Plus, Qwen-Plus, Qwen-Max",
+    "details": "Alibaba Cloud removed the new-user free quota for this model on Oct 29, 2026 (Model Studio \"new free quota\" page).",
+    "website": "https://bailian.console.alibabacloud.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "Scaleway Generative APIs",
+    "models": "GLM 5.2, DeepSeek V4.1 Flash",
+    "details": "Deprecated by Scaleway on Oct 16, 2026; end of life Nov 16, 2026, requests are routed to glm-5.3.",
+    "website": "https://console.scaleway.com/generative-api/models"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "Routeway",
+    "models": "DeepSeek V4 Flash, MiniMax M2.7",
+    "details": "No longer listed in api.routeway.ai/v1/models (Nov 4, 2026); replaced by DeepSeek V4.1 Flash.",
+    "website": "https://routeway.ai/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Models no longer free",
+    "provider": "Friendli AI",
+    "models": "DeepSeek V3.2",
+    "details": "No longer in the Friendli serverless catalog (api.friendli.ai/serverless/v1/models, Nov 4, 2026).",
+    "website": "https://friendli.ai/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "NVIDIA NIM",
+    "models": "DiffusionGemma 26B A4B, Riva Translate 4B v2, Cosmos Reason 2 8B, Palmyra Creative 122B, Muse Glimmer 30B, Gemma 3 12B IT, Llama 3.2 90B Vision, Llama 3.1 Nemotron Ultra 253B +11 more",
+    "details": "",
+    "website": "https://build.nvidia.com/explore/discover"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Cloudflare Workers AI",
+    "models": "FLUX.2 Dev (image), Whisper Large v3 Turbo, EuroLLM 9B, Apertus v1.5 8B, Granite 4.0 H Micro, Gemma SEA-LION v4 27B, DeepSeek R1 Distill Qwen 32B, Qwen2.5 Coder 32B +10 more",
+    "details": "",
+    "website": "https://dash.cloudflare.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "ModelScope",
+    "models": "Nex N2.5 Pro, LongCat Flash Lite, ERNIE 4.5 300B A47B, Intern-S2 Preview, InternVL3.5 241B A28B, GLM-4.7 Flash, Step 3.5 Flash, Qwen3.5 122B A10B +7 more",
+    "details": "",
+    "website": "https://modelscope.cn"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Ollama",
+    "models": "Gemma 4 (E4B / 12B / 26B / 31B), GPT-OSS 20B, GPT-OSS 120B, Nemotron 3.5 Super 120B, Flint 40B (coding MoE), Nemotron 3.5 Bolt E4B (vision), LFM3 1.7B, MiMo V2.6 9B",
+    "details": "",
+    "website": "https://ollama.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Scaleway Generative APIs",
+    "models": "Whisper Large v3, Voxtral Small 24B, Holo2 30B A3B, Pixtral 12B, Gemma 3 27B IT, Qwen3 Coder 30B A3B, Devstral 2 123B, DeepSeek V4.1 Flash (1017)",
+    "details": "",
+    "website": "https://console.scaleway.com/generative-api/models"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Vercel AI Gateway",
+    "models": "Llama 3.3 70B, MiniMax M3.1 Flash, GLM-4.7 Flash, Gemini 2.5 Flash, GPT-OSS 120B, Beam 1.0 (free), Nemotron 3.5 Lightning (free)",
+    "details": "",
+    "website": "https://vercel.com/ai-gateway"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Hyperbolic",
+    "models": "Qwen3.8 27B, MiMo V2.6 Flash, GLM-5.3 Flash, DeepSeek V4.1 Flash, DeepSeek V4 Flash 0731",
+    "details": "",
+    "website": "https://app.hyperbolic.xyz/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "OVH AI Endpoints",
+    "models": "BGE-M3 (embeddings), Whisper Large v3 Turbo, Qwen2.5 VL 72B Instruct, Mistral Small 3.2 24B",
+    "details": "",
+    "website": "https://endpoints.ai.cloud.ovh.net/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Jan.ai",
+    "models": "GPT-OSS 20B (GGUF), LFM3 1.7B (GGUF), Flint 40B (GGUF)",
+    "details": "",
+    "website": "https://jan.ai/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "LM Studio",
+    "models": "GPT-OSS 20B (GGUF), LFM3 1.7B (GGUF), Flint 40B (GGUF)",
+    "details": "",
+    "website": "https://lmstudio.ai/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Google AI Studio",
+    "models": "Gemma 4 26B A4B IT, Gemma 4 31B IT",
+    "details": "",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Routeway",
+    "models": "DeepSeek V4.1 Flash (free), MiniMax M3.1 Flash (free)",
+    "details": "",
+    "website": "https://routeway.ai/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Cohere",
+    "models": "Command A Translate, Command A Vision",
+    "details": "",
+    "website": "https://cohere.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "OpenRouter",
+    "models": "Crouton Alpha (stealth, free), Recursive Flint v1.0 (free)",
+    "details": "",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Nous Portal",
+    "models": "Crouton Alpha (stealth, free)",
+    "details": "",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Kilo AI Gateway",
+    "models": "Crouton Alpha (stealth, free)",
+    "details": "",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-11-04",
+    "change": "Free models added",
+    "provider": "Mistral (La Plateforme)",
+    "models": "Mistral Large 4 (Preview)",
+    "details": "",
+    "website": "https://console.mistral.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free tier ended",
+    "provider": "Yi AI",
+    "models": "",
+    "details": "01.AI ended its self-serve API on Sep 3, 2026; the API now returns model_service_closed (checked Oct 21 2026).",
+    "website": "https://www.01.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "New free provider",
+    "provider": "Dahl Inference",
+    "models": "",
+    "details": "",
+    "website": "https://inference.dahl.global/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "New free provider",
+    "provider": "BazaarLink",
+    "models": "",
+    "details": "",
+    "website": "https://bazaarlink.ai/free"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "New free provider",
+    "provider": "Inception Labs",
+    "models": "",
+    "details": "",
+    "website": "https://www.inceptionlabs.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "New free provider",
+    "provider": "IteraCompute",
+    "models": "",
+    "details": "",
+    "website": "https://iteracompute.com/free/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "Routeway",
+    "models": "Llama 3.3 70B Instruct, Gemma 4 31B, Laguna XS.2, GPT OSS 120B, Step 3.7 Flash",
+    "details": "Paid on Routeway: no :free variant in its live catalog (Oct 21 2026).",
+    "website": "https://routeway.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "Onomeo",
+    "models": "Qwen3.5 397B A17B, Qwen3.8 27B, DeepSeek V4 Pro",
+    "details": "",
+    "website": "https://onomeo.com"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "Kilo AI Gateway",
+    "models": "inclusionAI Ling 3.1 Flash, Thinking Machines Inkling Small, StepFun Step 5 Preview",
+    "details": "Now paid on Kilo Gateway (live catalog, Oct 21 2026).",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "NVIDIA NIM",
+    "models": "DeepSeek-R1, DeepSeek V4 Pro (0813), Kimi K3",
+    "details": "No longer supported after Jan 26, 2026 (build.nvidia.com deprecation notice).",
+    "website": "https://build.nvidia.com/explore/discover"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "BentoML",
+    "models": "OpenLLM Generic, Llama 3 8B Instruct",
+    "details": "Not a hosted free model: BentoCloud is a deployment platform with a free trial (Oct 21 2026).",
+    "website": "https://www.bentoml.com/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "Nous Portal",
+    "models": "StepFun Step 5 Preview",
+    "details": "Step 5 Preview is now paid on Nous Portal (live catalog, Oct 21 2026).",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "SiliconFlow",
+    "models": "GLM 5.3 Flash",
+    "details": "SiliconFlow's price table now lists GLM-5.3-Flash as paid (CNY 0.80 in / 2.80 out per 1M) (Oct 21 2026).",
+    "website": "https://www.siliconflow.cn/pricing"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "Fireworks AI",
+    "models": "Llama 3.3 70B Instruct",
+    "details": "No longer offered on Fireworks serverless (official serverless pricing page, Oct 21 2026).",
+    "website": "https://fireworks.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "Cloudflare Workers AI",
+    "models": "Llama 3.1 8B Instruct",
+    "details": "Cloudflare marks the model as unavailable (the -fp8 variant remains) (Oct 21 2026).",
+    "website": "https://dash.cloudflare.com/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "OpenRouter",
+    "models": "Apodex 1.1 Mini",
+    "details": "",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Models no longer free",
+    "provider": "Groq",
+    "models": "MiniMax M2.7",
+    "details": "Groq now offers MiniMax M2.7 to Enterprise customers only (official model page, Oct 21 2026).",
+    "website": "https://console.groq.com/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free again",
+    "provider": "LLM7.io",
+    "models": "",
+    "details": "",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Kilo AI Gateway",
+    "models": "Nemotron 3 Nano Omni Reasoning, LFM2.5 2.6B, Dots3-Note Preview, XingChen Xing4.0 29B A4B, Glyph Cluster (stealth), Reflection Beam 1.0, Nemotron 3.5 Super VL, MiniMax M3.1 Flash",
+    "details": "",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Onomeo",
+    "models": "Glyph Cluster (stealth), Gemini 3.5 Flash-Lite, Muse Glimmer 30B, GLM-4.6V Flash, GLM-4.7 Flash, GLM-4.5 Flash, Hunyuan 4 Preview",
+    "details": "",
+    "website": "https://onomeo.com"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "ModelScope",
+    "models": "Step 3.7 Flash, MiniMax M3, GLM-5.2, DeepSeek V4.1 Flash, Qwen3.5 397B A17B, Qwen3.8 27B",
+    "details": "",
+    "website": "https://modelscope.cn"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Ollama",
+    "models": "Ministral 3 8B, Bonsai 2 9B, Qwen3.6 35B, Qwen3.8 27B, Gemma 4 12B",
+    "details": "",
+    "website": "https://ollama.com/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Nous Portal",
+    "models": "Ornith 1.5 122B, Reflection Beam 1.0, LongCat 2.5 Preview, Laguna XS 2.1",
+    "details": "",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Fireworks AI",
+    "models": "Nemotron 3.5 Lightning 30B A3B, MiniMax M3, GPT-OSS 120B, GLM 5.3 Flash",
+    "details": "",
+    "website": "https://fireworks.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Cloudflare Workers AI",
+    "models": "Kimi K2.6, GLM-5.3 Flash, Qwen3.8 27B, DeepSeek V4.1 Flash",
+    "details": "",
+    "website": "https://dash.cloudflare.com/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Jan.ai",
+    "models": "Ternary Bonsai 2 27B (GGUF), Gemma 4 12B (GGUF), Qwen3.8 27B (GGUF)",
+    "details": "",
+    "website": "https://jan.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "LM Studio",
+    "models": "Ternary Bonsai 2 27B (GGUF), Gemma 4 12B (GGUF), Qwen3.8 27B (GGUF)",
+    "details": "",
+    "website": "https://lmstudio.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Aion Labs",
+    "models": "Aion 2.0, Aion 3.0 Mini, Aion 3.5 Mini",
+    "details": "",
+    "website": "https://www.aionlabs.ai/pricing/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Requesty",
+    "models": "Ling 3.0 Tiny, Nemotron 3 Nano Omni Reasoning, Nemotron 3 Nano 30B A3B",
+    "details": "",
+    "website": "https://requesty.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "SiliconFlow",
+    "models": "GLM-Z1 9B, Qwen2.5 7B Instruct, Xing4.0 29B A4B",
+    "details": "",
+    "website": "https://www.siliconflow.cn/pricing"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Scaleway Generative APIs",
+    "models": "Qwen3 235B A22B Instruct 2507, DeepSeek V4.1 Flash, GLM 5.3",
+    "details": "",
+    "website": "https://console.scaleway.com/generative-api/models"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "OpenRouter",
+    "models": "Nemotron 3.5 Super VL, XingChen Xing4.0 29B A4B, MiniMax M3.1 Flash",
+    "details": "",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "NVIDIA NIM",
+    "models": "Nemotron 3.5 Super VL, DeepSeek V4.1 Flash",
+    "details": "",
+    "website": "https://build.nvidia.com/explore/discover"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Google AI Studio",
+    "models": "Gemini 3 Flash Preview, Gemini 2.5 Flash-Lite",
+    "details": "",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Ollama Cloud",
+    "models": "Reflection Beam (501B)",
+    "details": "",
+    "website": "https://ollama.com/cloud"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Hetzner Inference API",
+    "models": "Qwen3.8 27B",
+    "details": "",
+    "website": "https://experiments.hetzner.com/inference"
+  },
+  {
+    "date": "2026-10-21",
+    "change": "Free models added",
+    "provider": "Friendli AI",
+    "models": "GLM-5.1",
+    "details": "",
+    "website": "https://friendli.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "DeepSeek",
+    "models": "",
+    "details": "DeepSeek's official pricing page lists pay-as-you-go prices only, with no sign-up token grant; legacy model names deepseek-chat / deepseek-reasoner were discontinued on 2026-07-24. Source: api-docs.deepseek.com (Oct 2026).",
+    "website": "https://platform.deepseek.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "Inference.net",
+    "models": "",
+    "details": "Inference.net is now pay-as-you-go only (billed per token); no free credits or free models on the official pricing page (Oct 2026). Previously listed models are no longer in its catalog.",
+    "website": "https://inference.net/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "Grok (xAI)",
+    "models": "",
+    "details": "xAI's API docs and model pages list per-token pricing only; the old $25/month beta credit is gone and the quickstart says to load credits before use. Source: docs.x.ai (Oct 2026).",
+    "website": "https://console.x.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "Venice.ai",
+    "models": "",
+    "details": "Venice's Free plan only includes 'API access (pay with credits)'; API credits come from purchases, DIEM staking or the Pro upgrade. Source: venice.ai/pricing, docs.venice.ai/overview/pricing (Oct 2026).",
+    "website": "https://venice.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "DeepInfra",
+    "models": "",
+    "details": "DeepInfra: 'You have to add a card or pre-pay or you won't be able to use our services.' No sign-up credit is offered on the official pricing page (Oct 2026).",
+    "website": "https://deepinfra.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "Together.AI",
+    "models": "",
+    "details": "Together AI requires a minimum $15 credit purchase before any API use (even for $0 models) and states it 'does not currently offer free trials'. Source: docs.together.ai/docs/billing (Oct 2026).",
+    "website": "https://together.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "SambaNova Cloud",
+    "models": "",
+    "details": "SambaNova Cloud's Free plan now says 'Add a payment method and purchase credits to run your first requests' — no more $5 sign-up credit. Source: cloud.sambanova.ai/plans (Oct 2026).",
+    "website": "https://cloud.sambanova.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free tier ended",
+    "provider": "Hugging Face Inference",
+    "models": "",
+    "details": "Free accounts no longer include Inference Providers credits: official pricing table lists 'Free Users | Monthly credits: None | credits purchase required'. PRO ($2/month credit) or prepaid credits needed. Source: huggingface.co/docs/inference-providers/pricing (Oct 2026).",
+    "website": "https://huggingface.co/inference-api/serverless"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "New free provider",
+    "provider": "Token Harbor",
+    "models": "",
+    "details": "",
+    "website": "https://tokenharbor.ai"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "New free provider",
+    "provider": "Onomeo",
+    "models": "",
+    "details": "",
+    "website": "https://onomeo.com"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Qwen (Alibaba)",
+    "models": "Qwen3-Plus, Qwen3-Coder-Plus, Qwen3-Max, Qwen-Turbo",
+    "details": "Not a valid Model Studio model id (absent from the official model list).",
+    "website": "https://bailian.console.alibabacloud.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Cloudflare Workers AI",
+    "models": "DeepSeek Coder 6.7B, Qwen 1.5 7B Chat, Phi-2, Mistral 7B Instruct v0.2",
+    "details": "Deprecated by Cloudflare on 2025-10-01 (Workers AI changelog).",
+    "website": "https://dash.cloudflare.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "LLM7.io",
+    "models": "Gemini 3.1 Flash-Lite, MiniMax M2.7, Qwen 2.5",
+    "details": "Moved to llm7.io's paid 'pro' tier.",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Kilo AI Gateway",
+    "models": "Tencent HY3, StepFun Step 3.7 Flash",
+    "details": "No longer in Kilo Gateway's free model list (live catalog, Oct 13 2026).",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "OpenRouter",
+    "models": "inclusionAI Ling 3.0 Flash Sante, Qwen3.8 27B",
+    "details": "The :free variant was removed from OpenRouter (live /api/v1/models, Oct 13 2026).",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Google AI Studio",
+    "models": "Gemini 3.5 Flash, Gemini 3.7 Flash",
+    "details": "Deprecated: now routed automatically to gemini-3.6-flash and no longer selectable (ai.google.dev deprecations).",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Fireworks AI",
+    "models": "DeepSeek V3, Qwen 2.5 72B Instruct",
+    "details": "No longer served serverless on Fireworks (on-demand deployment only).",
+    "website": "https://fireworks.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "SiliconFlow",
+    "models": "DeepSeek R1 Distill Qwen 7B",
+    "details": "No longer on SiliconFlow's pricing page.",
+    "website": "https://www.siliconflow.cn/pricing"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Replicate",
+    "models": "mistralai/mistral-7b-instruct-v0.2",
+    "details": "Model page no longer exists on Replicate (404).",
+    "website": "https://replicate.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Pollinations.ai",
+    "models": "Mistral-class (via Pollinations)",
+    "details": "The 'mistral' alias now points to a paid-only model on Pollinations.",
+    "website": "https://pollinations.ai"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Ollama Cloud",
+    "models": "Qwen3.5 (Cloud)",
+    "details": "No longer in Ollama's cloud model catalog.",
+    "website": "https://ollama.com/cloud"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "NVIDIA NIM",
+    "models": "Llama 4 Scout",
+    "details": "",
+    "website": "https://build.nvidia.com/explore/discover"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Novita AI",
+    "models": "Mistral Nemo",
+    "details": "No longer in Novita's live model list.",
+    "website": "https://novita.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Nous Portal",
+    "models": "Hermes 4",
+    "details": "No longer in the Nous Portal model catalog (live /v1/models, Oct 2026).",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Models no longer free",
+    "provider": "Groq",
+    "models": "Moonshot Kimi K2",
+    "details": "Deprecated by Groq (console.groq.com/docs/deprecations); not in the current model list.",
+    "website": "https://console.groq.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "Kilo AI Gateway",
+    "models": "inclusionAI Ling 3.1 Flash, Cohere North Mini Code, Thinking Machines Inkling Small, Nemotron 3.5 Lightning, Poolside Laguna S 2.1, StepFun Step 5 Preview, Nemotron 3 Super 120B A12B, Nemotron 3 Ultra 550B A55B +1 more",
+    "details": "",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "Requesty",
+    "models": "Mistral Leanstral 1.5, Meta Muse Glimmer 30B, inclusionAI Ling 3.1 Flash, Gemma 4 31B IT, Nemotron 3.5 Lightning 30B A3B",
+    "details": "",
+    "website": "https://requesty.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "Pollinations.ai",
+    "models": "GPT-OSS 20B, Mistral Large 3, Kimi K2.6, GLM 5.3 Flash, DeepSeek V4 Flash",
+    "details": "",
+    "website": "https://pollinations.ai"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "Nous Portal",
+    "models": "Poolside Laguna S 2.1, StepFun Step 3.7 Flash, Upstage Solar Mini 4, Meituan LongCat 2.0, StepFun Step 5 Preview",
+    "details": "",
+    "website": "https://portal.nousresearch.com"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "SiliconFlow",
+    "models": "GLM-4 9B 0414, DeepSeek R1 0528 Qwen3 8B, Qwen3.5 4B, GLM 5.3 Flash",
+    "details": "",
+    "website": "https://www.siliconflow.cn/pricing"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "Scaleway Generative APIs",
+    "models": "Gemma 4 26B A4B IT, GPT-OSS 120B, Qwen3.6 35B A3B, DeepSeek V4 Flash (0731)",
+    "details": "",
+    "website": "https://console.scaleway.com/generative-api/models"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "OpenRouter",
+    "models": "Liquid LFM 2.5 2.6B, Nemotron 3 Nano Omni 30B A3B Reasoning, Gemma 4 26B A4B IT, Gemma 4 31B IT",
+    "details": "",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "Routeway",
+    "models": "Muse Glimmer 30B, MiniMax M2.7, DeepSeek V4 Flash",
+    "details": "",
+    "website": "https://routeway.ai/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "Qwen (Alibaba)",
+    "models": "Qwen3.8 Flash, Qwen3.7 Plus",
+    "details": "",
+    "website": "https://bailian.console.alibabacloud.com/"
+  },
+  {
+    "date": "2026-10-13",
+    "change": "Free models added",
+    "provider": "LLM7.io",
+    "models": "Nemotron 3 Nano 30B, GLM 5.3 Flash",
+    "details": "",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free tier ended",
+    "provider": "Hyperbolic",
+    "models": "",
+    "details": "Hyperbolic retired its serverless inference API and playground; requests to the old models no longer work. Only GPU rentals remain.",
+    "website": "https://app.hyperbolic.xyz/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "New free provider",
+    "provider": "Routeway",
+    "models": "",
+    "details": "",
+    "website": "https://routeway.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "New free provider",
+    "provider": "Vercel AI Gateway",
+    "models": "",
+    "details": "",
+    "website": "https://vercel.com/ai-gateway"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "New free provider",
+    "provider": "Kilo AI Gateway",
+    "models": "",
+    "details": "",
+    "website": "https://kilo.ai/gateway"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "OpenRouter",
+    "models": "NVIDIA: Nemotron 3 Ultra (free, promo), OpenAI: gpt-oss-120b (free), Meta: Llama 4 Scout (free), Meta: Llama 4 Maverick (free), DeepSeek: V4 Flash (free), Microsoft: Phi-3 Mini (free), Microsoft: Phi-3 Medium (free), Qwen 2.5 VL 72B Instruct (free) +8 more",
+    "details": "No longer listed among OpenRouter free models (Oct 2026 check).",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Google AI Studio",
+    "models": "Gemini 3.1 Flash, Gemini 3.0 Flash-Lite, Gemini 3.0 Flash, Gemini 3.1 Pro, Gemini 2.0 Flash Thinking, Gemini 2.0 Flash, Gemini 1.5 Pro, Gemini 1.5 Flash",
+    "details": "Model ID no longer listed in the Gemini API pricing/deprecations pages; superseded by Gemini 3.5–3.8.",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Grok (xAI)",
+    "models": "Grok 4.1 Fast, Grok 4, Grok-2 Vision, Grok-2 Mini, Grok-2",
+    "details": "No longer listed in the xAI API model list (current: Grok 4.3 to 4.7); free credit availability not confirmed.",
+    "website": "https://console.x.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "SambaNova Cloud",
+    "models": "Qwen 2.5 72B Instruct, Qwen 2.5 Coder 32B, Llama 3.1 8B Instruct, Llama 3.1 70B Instruct, Llama 3.1 405B Instruct",
+    "details": "No longer in SambaCloud current model list (Oct 2026 check).",
+    "website": "https://cloud.sambanova.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Mistral (La Plateforme)",
+    "models": "Mistral Medium 3.5, Mixtral 8x7B, Mistral 7B, Mistral Nemo",
+    "details": "Retired by Mistral on August 31, 2026; replaced by Mistral Medium 3.5.",
+    "website": "https://console.mistral.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Cerebras",
+    "models": "Llama 3.1 70B (Fast), Llama 4 Scout (Fast), Llama 3.1 8B (Fast), Qwen3 32B (Fast)",
+    "details": "Deprecated by Cerebras (replacement: GPT OSS 120B).",
+    "website": "https://cerebras.ai/inference"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Venice.ai",
+    "models": "Stable Diffusion 3, Dolphin Mixtral, Llama 3.1 405B",
+    "details": "Deprecated: no longer in the Venice API model list (Oct 2026).",
+    "website": "https://venice.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Nebius (Token Factory)",
+    "models": "Qwen 2.5 72B, Mistral Large, Llama 3.1 70B",
+    "details": "Absent from the current Nebius Token Factory catalog (checked on OpenRouter and pricepertoken, Oct 2026).",
+    "website": "https://tokenfactory.nebius.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Scaleway Generative APIs",
+    "models": "Mistral Large, Llama 3.1 8B, Llama 3.1 70B",
+    "details": "Only Mistral Large 3 (2512) remains in the catalog and it is not available on serverless.",
+    "website": "https://console.scaleway.com/generative-api/models"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Requesty",
+    "models": "Llama 3.1 70B (via routing), Claude 3.5 Sonnet (via routing), GPT-4o (via routing)",
+    "details": "Paid model on Requesty, not part of the free models list (Oct 2026 check).",
+    "website": "https://requesty.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Groq",
+    "models": "Qwen3.6 27B, Groq Compound Mini, Groq Compound",
+    "details": "Deprecated by Groq on September 14, 2026; replaced by Qwen3.8 27B.",
+    "website": "https://console.groq.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "LLM7.io",
+    "models": "DeepSeek-R1",
+    "details": "Reported unavailable by a visitor (API error \"Model deepseek-r1 is currently unavailable\"); not in LLM7 current list.",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Novita AI",
+    "models": "Llama 3.1 70B Instruct",
+    "details": "No longer listed in the Novita public model catalog (Oct 2026 check).",
+    "website": "https://novita.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "Ollama Cloud",
+    "models": "DeepSeek V4 Flash (Cloud)",
+    "details": "Renamed by Ollama to deepseek-v4.1-flash.",
+    "website": "https://ollama.com/cloud"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Models no longer free",
+    "provider": "DeepSeek",
+    "models": "DeepSeek-V4 Flash",
+    "details": "Legacy name; DeepSeek now serves it as deepseek-flash (V4.1-Flash).",
+    "website": "https://platform.deepseek.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "OpenRouter",
+    "models": "Apodex 1.1 Mini, Poolside Laguna XS 2.1, Cohere North Mini Code, Qwen3.8 27B, Thinking Machines Inkling Small, Thinking Machines Inkling, NVIDIA Nemotron 3 Super, inclusionAI Ling 3.0 Flash Sante +4 more",
+    "details": "",
+    "website": "https://openrouter.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Nebius (Token Factory)",
+    "models": "Qwen3 235B A22B Instruct 2507, GLM 5.3, GPT OSS 120B, Qwen3.8 27B, DeepSeek V4 Pro (0813), Kimi K3, NVIDIA Nemotron 3 Super 120B, Qwen3.5 397B A17B +3 more",
+    "details": "",
+    "website": "https://tokenfactory.nebius.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "OVH AI Endpoints",
+    "models": "Llama 3.3 70B Instruct, GPT OSS 20B, GPT OSS 120B, Qwen3.5 9B, Qwen3.5 397B A17B, Qwen3.6 27B, Qwen3.8 27B",
+    "details": "",
+    "website": "https://endpoints.ai.cloud.ovh.net/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Cloudflare Workers AI",
+    "models": "GLM 4.7 Flash, Mistral Small 3.1 24B, Qwen3 30B A3B, Gemma 4 26B A4B, Llama 4 Scout 17B, GPT OSS 20B, GPT OSS 120B",
+    "details": "",
+    "website": "https://dash.cloudflare.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "LLM7.io",
+    "models": "Mistral Nemo Instruct 2407, Codestral Latest, Gemini 3.1 Flash-Lite, MiniMax M2.7, GPT OSS 20B, DeepSeek V4 Flash 0731",
+    "details": "",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Scaleway Generative APIs",
+    "models": "Mistral Medium 3.5 128B, Mistral Small 3.2 24B, Llama 3.3 70B Instruct, Qwen3.5 397B A17B, Qwen3.8 27B, GLM 5.2",
+    "details": "",
+    "website": "https://console.scaleway.com/generative-api/models"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "SambaNova Cloud",
+    "models": "MiniMax M3 (preview), Gemma 4 31B (preview), DeepSeek V3.2 (preview), DeepSeek V3.1, GPT OSS 120B, MiniMax M2.7",
+    "details": "",
+    "website": "https://cloud.sambanova.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Mistral (La Plateforme)",
+    "models": "Codestral 2508, Ministral 3 8B, Ministral 3 14B, Mistral Large 3, Mistral Small 4, Mistral Medium 3.5",
+    "details": "",
+    "website": "https://console.mistral.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Google AI Studio",
+    "models": "Gemini 3.1 Flash-Lite, Gemini 3.5 Flash-Lite, Gemini 3.5 Flash, Gemini 3.6 Flash, Gemini 3.7 Flash, Gemini 3.8 Flash",
+    "details": "",
+    "website": "https://aistudio.google.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Novita AI",
+    "models": "GLM 5.3, Kimi K3, DeepSeek V4.1 Flash, Qwen3.8 27B, Llama 3.3 70B Instruct",
+    "details": "",
+    "website": "https://novita.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Friendli AI",
+    "models": "DeepSeek V3.2, Gemma 4 31B, GLM 5.2, GLM 5.3 Flash, GLM 5.3",
+    "details": "",
+    "website": "https://friendli.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Requesty",
+    "models": "Poolside Laguna M.1, Poolside Laguna XS.2, NVIDIA Nemotron 3 Super, NVIDIA Nemotron 3 Ultra",
+    "details": "",
+    "website": "https://requesty.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "NVIDIA NIM",
+    "models": "Nemotron 3 Ultra 550B A55B, Nemotron 3.5 Lightning 30B A3B, DeepSeek V4 Pro (0813), Kimi K3",
+    "details": "",
+    "website": "https://build.nvidia.com/explore/discover"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Fireworks AI",
+    "models": "GLM 5.3, DeepSeek V4.1 Flash, Kimi K3",
+    "details": "",
+    "website": "https://fireworks.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Qwen (Alibaba)",
+    "models": "Qwen3.8 Max, Qwen3.7 Max, Qwen3.6 Plus",
+    "details": "",
+    "website": "https://bailian.console.alibabacloud.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "SiliconFlow",
+    "models": "DeepSeek R1 Distill Qwen 7B, Qwen3 8B",
+    "details": "",
+    "website": "https://www.siliconflow.cn/pricing"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Ollama Cloud",
+    "models": "Gemma 4, DeepSeek V4.1 Flash",
+    "details": "",
+    "website": "https://ollama.com/cloud"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Cohere",
+    "models": "North Mini Code, Command A Reasoning",
+    "details": "",
+    "website": "https://cohere.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Cerebras",
+    "models": "Qwen 3.8 27B, GPT OSS 120B",
+    "details": "",
+    "website": "https://cerebras.ai/inference"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Z.AI (GLM)",
+    "models": "GLM-4.6V-Flash (vision)",
+    "details": "",
+    "website": "https://z.ai/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "DeepSeek",
+    "models": "DeepSeek Flash (V4.1)",
+    "details": "",
+    "website": "https://platform.deepseek.com/"
+  },
+  {
+    "date": "2026-10-04",
+    "change": "Free models added",
+    "provider": "Groq",
+    "models": "Qwen3.8 27B",
+    "details": "",
+    "website": "https://console.groq.com/"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "Free tier ended",
+    "provider": "Glhf.chat",
+    "models": "",
+    "details": "Rebranded to Synthetic (synthetic.new) in June 2026, which has no free tier. The legacy glhf.chat domain now returns a persistent Cloudflare 522 error.",
+    "website": "https://glhf.chat/"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "New free provider",
+    "provider": "Nscale",
+    "models": "",
+    "details": "",
+    "website": "https://www.nscale.com/product/inference"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "New free provider",
+    "provider": "Aion Labs",
+    "models": "",
+    "details": "",
+    "website": "https://www.aionlabs.ai/pricing/"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "New free provider",
+    "provider": "ModelScope",
+    "models": "",
+    "details": "",
+    "website": "https://modelscope.cn"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "New free provider",
+    "provider": "SiliconFlow",
+    "models": "",
+    "details": "",
+    "website": "https://www.siliconflow.cn/pricing"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "New free provider",
+    "provider": "Pollinations.ai",
+    "models": "",
+    "details": "",
+    "website": "https://pollinations.ai"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "New free provider",
+    "provider": "LLM7.io",
+    "models": "",
+    "details": "",
+    "website": "https://llm7.io"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "New free provider",
+    "provider": "Hetzner Inference API",
+    "models": "",
+    "details": "",
+    "website": "https://experiments.hetzner.com/inference"
+  },
+  {
+    "date": "2026-08-19",
+    "change": "Models no longer free",
+    "provider": "Groq",
+    "models": "Llama 3.3 70B (llama-3.3-70b-versatile), Llama 3.1 8B (llama-3.1-8b-instant)",
+    "details": "Officially deprecated and shut down by Groq on 2026-08-16 (confirmed via console.groq.com/docs/deprecations). Replacements: openai/gpt-oss-20b and openai/gpt-oss-120b / qwen/qwen3.6-27b.",
+    "website": "https://console.groq.com/"
+  }
+]

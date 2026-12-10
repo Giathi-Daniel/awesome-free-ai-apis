@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Claude Code",
+    "category": "Coding assistant",
+    "kind": "CLI",
+    "website": "https://code.claude.com/docs/en/overview",
+    "how": "Needs the Anthropic Messages API (/v1/messages), not OpenAI Chat Completions. Use a provider with a native Anthropic endpoint (OpenRouter, Z.AI, FreeInference, local Ollama, LM Studio) or put a translation proxy (LiteLLM, claude-code-router) in front of an OpenAI-only provider. Always set ANTHROPIC_MODEL.",
+    "config": "export ANTHROPIC_BASE_URL=<anthropic-compatible URL>; export ANTHROPIC_AUTH_TOKEN=<key>; export ANTHROPIC_MODEL=<model id>  (e.g. Z.AI: https://api.z.ai/api/anthropic + glm-4.7-flash)"
+  },
+  {
+    "name": "Codex CLI",
+    "category": "Coding assistant",
+    "kind": "CLI",
+    "website": "https://github.com/openai/codex",
+    "how": "Add a provider block to ~/.codex/config.toml with wire_api = \"chat\".",
+    "config": "~/.codex/config.toml"
+  },
+  {
+    "name": "Cursor",
+    "category": "Coding assistant",
+    "kind": "IDE",
+    "website": "https://cursor.com",
+    "how": "Settings > Models > enable \"Override OpenAI Base URL\", paste the provider base URL + key, then Add model with the model ID (e.g. Groq https://api.groq.com/openai/v1 + openai/gpt-oss-120b). Only one custom base URL active at a time; tab-completion still uses Cursor models.",
+    "config": "Settings > Models"
+  },
+  {
+    "name": "OpenCode",
+    "category": "Coding assistant",
+    "kind": "CLI",
+    "website": "https://opencode.ai",
+    "how": "Use /connect or a per-provider environment variable (e.g. GROQ_API_KEY, GOOGLE_API_KEY).",
+    "config": "/connect or env vars"
+  },
+  {
+    "name": "LangChain (Python)",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://docs.langchain.com/oss/python/langchain/overview",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install langchain-openai"
+  },
+  {
+    "name": "LangChain.js",
+    "category": "Framework / app",
+    "kind": "JavaScript / TypeScript",
+    "website": "https://docs.langchain.com/oss/javascript/langchain/overview",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "npm install @langchain/openai"
+  },
+  {
+    "name": "LlamaIndex",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://www.llamaindex.ai",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install llama-index-llms-openai-like"
+  },
+  {
+    "name": "CrewAI",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://www.crewai.com",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install crewai"
+  },
+  {
+    "name": "Pydantic AI",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://pydantic.dev/docs/ai/overview/",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install pydantic-ai"
+  },
+  {
+    "name": "OpenAI Agents SDK",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://openai.github.io/openai-agents-python/",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install openai-agents"
+  },
+  {
+    "name": "Vercel AI SDK",
+    "category": "Framework / app",
+    "kind": "JavaScript / TypeScript",
+    "website": "https://ai-sdk.dev",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "npm install ai @ai-sdk/openai-compatible"
+  },
+  {
+    "name": "LiteLLM",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://www.litellm.ai",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install litellm"
+  },
+  {
+    "name": "Agno",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://www.agno.com",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install agno openai"
+  },
+  {
+    "name": "smolagents (Hugging Face)",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://huggingface.co/docs/smolagents",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install smolagents openai"
+  },
+  {
+    "name": "DSPy",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://dspy.ai/current/",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install dspy"
+  },
+  {
+    "name": "Google ADK",
+    "category": "Framework / app",
+    "kind": "Python",
+    "website": "https://adk.dev/",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "pip install google-adk litellm"
+  },
+  {
+    "name": "n8n",
+    "category": "Framework / app",
+    "kind": "No-code",
+    "website": "https://n8n.io",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "settings only"
+  },
+  {
+    "name": "Dify",
+    "category": "Framework / app",
+    "kind": "No-code",
+    "website": "https://dify.ai",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "settings only"
+  },
+  {
+    "name": "Open WebUI",
+    "category": "Framework / app",
+    "kind": "No-code",
+    "website": "https://openwebui.com",
+    "how": "Point the OpenAI-compatible client at any free provider base URL with its key and a free model ID.",
+    "config": "settings only"
+  }
+]

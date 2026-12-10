@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Sign-up legend",
+    "note": "\"Free account, no card\" = no payment card needed; \"Email / account sign-up\" = account required, no card; \"Phone verification\" = an SMS/phone check is needed; \"Credit card required\" = a card must be on file to unlock the free tier/credits (usually not charged)."
+  },
+  {
+    "topic": "Access types",
+    "note": "Permanent free tier = ongoing free access with rate limits, quota resets. Renewable credits = free allowance that resets daily/weekly/monthly. One-time trial credits = credits granted once at sign-up; when spent, it is over."
+  },
+  {
+    "topic": "Are they really free?",
+    "note": "Yes, within limits. None are unlimited; the limits are in the provider sheet. Local tools (Ollama, LM Studio, etc.) are the only truly unlimited option because they use your own hardware."
+  },
+  {
+    "topic": "Commercial use",
+    "note": "Depends on the provider. Some free tiers are for evaluation / non-commercial use only (e.g. Cohere trial keys), and free models on some gateways may use your prompts for training. Read the terms and keep a fallback: free tiers can change with little notice."
+  },
+  {
+    "topic": "Privacy",
+    "note": "Free models, especially on aggregators, may log or train on inputs. Avoid sending secrets or personal data to a free endpoint, or run a local model when privacy matters."
+  },
+  {
+    "topic": "Hitting limits (HTTP 429)",
+    "note": "You hit the free limit. Wait for the window (per minute / day / month) to reset, retry with backoff, or switch to another provider that serves the same model (see \"Models On Multiple Providers\")."
+  },
+  {
+    "topic": "Switching providers",
+    "note": "Change three things: base URL, API key and model ID. All three are in the \"API Keys & Providers\" and \"Free Models\" sheets."
+  },
+  {
+    "topic": "Agent / coding sessions",
+    "note": "Agent sessions send many requests in a row, so a 20-30 requests/minute plan throttles quickly. Prefer fast providers (Groq, NVIDIA NIM), spread load across several providers, or use a local model."
+  },
+  {
+    "topic": "What was excluded from the source list",
+    "note": "Services that resell or share other companies' models (\"free Claude/GPT key pools\"), reverse-engineered web apps and \"star to unlock\" schemes are not included."
+  }
+]

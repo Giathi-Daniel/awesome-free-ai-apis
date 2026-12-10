@@ -1,0 +1,67 @@
+**[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
+
+
+# Modal
+
+![🔁 Renewable credits](https://img.shields.io/badge/Renewable%20credits-D97757?style=flat-square) ![signup](https://img.shields.io/badge/sign--up-Card-1F1E1D?style=flat-square) ![models](https://img.shields.io/badge/free_models-5-D97757?style=flat-square)
+
+> Monthly free compute credits on the Starter plan (amount on modal.com/pricing)
+
+> [!WARNING]
+> - The provider does not publish the size of the free credit. Check your console after sign-up.
+
+## At a glance
+
+|  |  |
+|---|---|
+| Type | 🔁 Renewable credits |
+| What's free | Monthly free compute credits on the Starter plan (amount on modal.com/pricing) |
+| Rate limit | No per-token quota; Starter allows up to 10 concurrent GPUs |
+| Daily / monthly limit | — |
+| Sign-up | Credit card required (usually not charged) |
+| Credit card | Required (usually not charged) |
+| Phone verification | Not required |
+| OpenAI-compatible base URL | — |
+| Native base URL | — |
+| Anthropic-compatible URL | — |
+| Extra setup | None |
+| Website | [https://modal.com/](https://modal.com/) |
+| Get an API key | [https://modal.com/](https://modal.com/) |
+| Last verified | 2026-12-10 |
+
+## Free models (5)
+
+| Model | Model ID (send this) | Type | Context | Vision |
+|---|---|---|---|---|
+| GPT-OSS 120B | `openai/gpt-oss-120b` | chat | — | — |
+| Qwen3.6 27B | `Qwen/Qwen3.6-27B` | chat | 256K | — |
+| Gemma 4 26B A4B IT | `google/gemma-4-26B-A4B-it` | chat | 256K | — |
+| Qwen3.5 9B | `Qwen/Qwen3.5-9B` | chat | 256K | — |
+| Qwen3.5 4B | `Qwen/Qwen3.5-4B` | chat | — | — |
+
+## Quick start
+
+The base URL is shown in the provider's console after sign-up: [https://modal.com/](https://modal.com/).
+
+### Claude Code
+
+No native Anthropic endpoint. Put a translation proxy in front of the OpenAI endpoint above: see [Claude Code with free models → Option B](../guides/claude-code-with-free-models.md#option-b-any-openai-compatible-provider-through-a-proxy).
+
+## Recent changes
+
+| Date | Change | Details |
+|---|---|---|
+| 2026-11-29 | New free provider | — |
+
+[![Ask Claude](https://img.shields.io/badge/Ask_Claude_to_set_it_up-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20want%20to%20use%20the%20free%20tier%20of%20Modal%20%28https%3A%2F%2Fmodal.com%2F%29.%20Base%20URL%3A%20see%20docs.%20Walk%20me%20through%20getting%20a%20key%2C%20making%20my%20first%20call%20in%20Python%2C%20and%20staying%20inside%20the%20free%20limits%20%28No%20per-token%20quota%3B%20Starter%20allows%20up%20to%2010%20concurrent%20GPUs%3B%20%29.%20Also%20suggest%202%20fallback%20providers%20from%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis.)
+
+---
+
+> [!TIP]
+> **Free limits change every week.** I post new free AI APIs, models and Claude tricks almost every day on 𝕏: **[follow @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**. Learn the maths behind AI and quant in 3D at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**
+
+**[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
+
+[![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
+
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

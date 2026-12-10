@@ -1,0 +1,65 @@
+[
+  {
+    "need": "Best all-rounder (long context, images)",
+    "provider": "Google AI Studio",
+    "signup": "No card",
+    "limits": "⏱️ Varies by model (per-model limits are now shown only inside AI Studio) | 📅 Varies by model (shown in AI Studio). Free: Gemini 4 Hydrogen, Gemini…",
+    "models": "Gemini 3.8 Flash, Gemini 3 Flash Preview, Gemini 3.1 Flash-Lite"
+  },
+  {
+    "need": "Fastest responses",
+    "provider": "Groq",
+    "signup": "No card",
+    "limits": "⏱️ 30 RPM; 8K TPM on most chat models (varies by model) | 📅 1,000 requests/day and 200K tokens/day on gpt-oss / Qwen (varies by m…",
+    "models": "GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B"
+  },
+  {
+    "need": "Many free models behind one key",
+    "provider": "OpenRouter",
+    "signup": "No card",
+    "limits": "⏱️ 20 requests/minute | 📅 50 requests/day (up to 1000 with $10 topup)",
+    "models": "Gemma 4 31B IT, Gemma 4 26B A4B IT, Nemotron 3.5 Super VL"
+  },
+  {
+    "need": "Large open models (GLM, Mistral Large, Nemotron)",
+    "provider": "NVIDIA NIM",
+    "signup": "Phone check",
+    "limits": "⏱️ ~40 RPM (varies per model, not published)",
+    "models": "GLM-5.3 Flash, Gemma 4 31B IT, MiniMax M3.1 Flash"
+  },
+  {
+    "need": "Try it with no account at all",
+    "provider": "Kilo AI Gateway",
+    "signup": "No card",
+    "limits": "⏱️ 200 requests/hour per IP on free models (anonymous use allowed) | 📅 Default free models only",
+    "models": "Nemotron 3.5 Super VL, Nemotron 3 Ultra 550B A55B, Nemotron 3.5 Lightning"
+  },
+  {
+    "need": "Claude Code (native Anthropic endpoint)",
+    "provider": "Z.AI (GLM)",
+    "signup": "Email sign-up",
+    "limits": "⏱️ ~1 request/second (Flash models) | 📅 ~1,000 requests/day (Flash tier)",
+    "models": "GLM-4.6V-Flash (vision), GLM-4.5-Flash, GLM-4.7-Flash"
+  },
+  {
+    "need": "Text, image and speech models in one free plan",
+    "provider": "Cloudflare Workers AI",
+    "signup": "No card",
+    "limits": "⏱️ Varies by model | 📅 10,000 neurons/day",
+    "models": "GPT OSS 120B, Qwen3.8 27B, GLM 4.7 Flash"
+  },
+  {
+    "need": "Hosted in the EU",
+    "provider": "OVH AI Endpoints",
+    "signup": "Email sign-up",
+    "limits": "⏱️ 2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-…",
+    "models": "GPT OSS 120B, Qwen3.8 27B, Gemma 4 26B A4B"
+  },
+  {
+    "need": "Unlimited and private (runs on your computer)",
+    "provider": "Ollama",
+    "signup": "No card",
+    "limits": "No limits: your hardware is the limit",
+    "models": "GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B"
+  }
+]
