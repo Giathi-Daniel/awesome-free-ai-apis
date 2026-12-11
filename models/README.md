@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🧠 Every free model (458)
+# 🧠 Every free model (464)
 
-458 free model routes across 89 providers (263 distinct models). Sorted by how many providers offer them free.
+464 free model routes across 90 providers (267 distinct models). Sorted by how many providers offer them free.
 
 **Browse by type:** [💬 Chat & reasoning](#-chat--reasoning) · [👁️ Vision](vision.md) · [🔢 Embeddings & rerank](embeddings.md) · [🎙️ Speech & audio](speech-and-audio.md) · [🎨 Image & video](image-and-video.md) · [🔁 On many providers](multi-provider.md)
 
@@ -255,4 +255,4 @@
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

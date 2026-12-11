@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[🤖 Claude Code](../guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](../guides/quickstart.md)** · **[💻 Local](../local/README.md)** · **[🪦 Graveyard](../changelog/graveyard.md)**
 
 
-# 🔑 All 89 free AI API providers
+# 🔑 All 90 free AI API providers
 
-Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 82 of them need **no credit card**. Last verified **2026-12-10**.
+Every provider in this list gives you **free API access** today: a permanent free tier, credits that renew, or a one-time trial. 83 of them need **no credit card**. Last verified **2026-12-11**.
 
 **Jump to:** [🟢 Permanent free tier](#-permanent-free-tier) · [🔁 Renewable credits](#-renewable-credits) · [🎁 One-time trial](#-one-time-trial) · [By category](#by-category)
 
@@ -91,6 +91,7 @@ Every provider in this list gives you **free API access** today: a permanent fre
 | [Fireworks AI](../providers/fireworks-ai.md) | 🎁 Trial | Free starter credit for new accounts (amount no longer stated by Fireworks; historically… | 10 RPM (no payment method) / up to 6,000 RPM (with card + credits) | ✉️ Email | ✅ | — | 7 | [Get key](https://fireworks.ai/) |
 | [AMD Token Lab](../providers/amd-token-lab.md) | 🎁 Trial | Free access through AMD Developer member perks (amount not published) | 20 requests/minute per key | ✉️ Email | ✅ | — | 6 | [Get key](https://developer.amd.com/member-perks/) |
 | [Baichuan AI](../providers/baichuan-ai.md) | 🎁 Trial | Trial credits for new accounts (terms not published) | Not published | ✉️ Email | ✅ | — | 6 | [Get key](https://platform.baichuan-ai.com/) |
+| [Deepgram (speech)](../providers/deepgram.md) 🆕 | 🎁 Trial | $200 free credit, no card, no expiration; Duration: One-time | 150 concurrent streaming speech-to-text connections (Pay as you go) · Credit-based (about 43,000 minutes of… | ✉️ Email | — | — | 6 | [Get key](https://console.deepgram.com/signup) |
 | [Regolo.ai](../providers/regolo-ai.md) | 🎁 Trial | 30-day trial, 1M tokens/day, no card; Duration: 30 days | 1M tokens per day during the 30-day trial | ✉️ Email | ✅ | — | 6 | [Get key](https://regolo.ai) |
 | [Voyage AI (embeddings & rerankers)](../providers/voyage-ai.md) | 🎁 Trial | First 200M tokens free per model (voyage-4 family, rerank-2.5); 50M on domain models;… | Reduced until a payment method is added (Tier 1 = 2000 RPM, 2M-16M TPM) | ✉️ Email | ✅ | — | 6 | [Get key](https://docs.voyageai.com/docs/pricing) |
 | [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](../providers/google-vertex-ai-express-mode.md) | 🎁 Trial | Free-tier quota access, no billing account; Duration: Up to 90 days for new Google Cloud… | Gemini 2.5 models: 10 RPM; Gemini 3 models: dynamic limits · Free-tier quotas (per model) | ✉️ Email | — | — | 5 | [Get key](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview) |
@@ -131,4 +132,4 @@ Every provider in this list gives you **free API access** today: a permanent fre
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-11 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>

@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "change": "New free provider",
+    "provider": "Deepgram",
+    "models": "Flux, Nova-3, Aura-2",
+    "details": "$200 free credit for speech-to-text and text-to-speech, no card, no expiration.",
+    "website": "https://deepgram.com/pricing"
+  },
+  {
     "date": "2026-12-10",
     "change": "New free provider",
     "provider": "AnyAPI",

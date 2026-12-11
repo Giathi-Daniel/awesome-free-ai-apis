@@ -4534,5 +4534,59 @@
     "type": "chat",
     "context": null,
     "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Flux (English)",
+    "id": "flux-general-en",
+    "family": "flux",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Flux (Multilingual)",
+    "id": "flux-general-multi",
+    "family": "flux",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Nova-3",
+    "id": "nova-3",
+    "family": "nova-3",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Nova-3 Medical",
+    "id": "nova-3-medical",
+    "family": "nova-3",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Whisper Large",
+    "id": "whisper-large",
+    "family": "whisper-large",
+    "type": "transcription",
+    "context": null,
+    "vision": false
+  },
+  {
+    "provider": "deepgram",
+    "name": "Aura-2 (e.g. aura-2-thalia-en)",
+    "id": "aura-2-thalia-en",
+    "family": "aura-2",
+    "type": "speech",
+    "context": null,
+    "vision": false
   }
 ]

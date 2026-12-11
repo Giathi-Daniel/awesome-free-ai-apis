@@ -2185,5 +2185,31 @@
     "quota": "Credit-based",
     "signup": "Email / account sign-up (no card)",
     "notes": "Australian OpenAI- and Anthropic-compatible gateway for Kimi K3.1 Pro (standard and Highspeed) and Kimi K3, about 10% below list price, with no content logging. New accounts get $0.50 of trial credit."
+  },
+  {
+    "id": "deepgram",
+    "name": "Deepgram (speech)",
+    "tier": "trial",
+    "website": "https://deepgram.com/pricing",
+    "key_url": "https://console.deepgram.com/signup",
+    "base_url": "https://api.deepgram.com/v1",
+    "native_url": "https://api.deepgram.com/v1/listen",
+    "anthropic_url": "",
+    "anthropic": false,
+    "free_offer": "$200 free credit, no card, no expiration; Duration: One-time",
+    "rate_limit": "150 concurrent streaming speech-to-text connections (Pay as you go)",
+    "quota": "Credit-based (about 43,000 minutes of Nova-3 transcription)",
+    "signup": "Email / account sign-up (no card)",
+    "card": false,
+    "phone": false,
+    "openai_compatible": false,
+    "extra_setup": "Native REST and WebSocket API (Authorization: Token <key>), not OpenAI-compatible.",
+    "notes": "Deepgram makes its own speech models: Flux and Nova-3 for speech-to-text and Aura-2 for text-to-speech. New accounts get $200 of credit with no card, and the credit does not expire. NOTE: speech and audio only, not chat.",
+    "verification": "",
+    "verified": "2026-12-11",
+    "flags": [
+      "not-chat"
+    ],
+    "new": true
   }
 ]
